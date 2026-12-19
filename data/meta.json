@@ -1,0 +1,80 @@
+{
+  "brand": {
+    "name": "Luca Ostinelli",
+    "owner": "Luca Ostinelli"
+  },
+  "nav": [
+    {
+      "to": "/",
+      "label": "Home",
+      "end": true
+    },
+    {
+      "to": "/projects",
+      "label": "Projects"
+    },
+    {
+      "to": "/publications",
+      "label": "Publications"
+    },
+    {
+      "to": "/experience",
+      "label": "Experience"
+    },
+    {
+      "to": "/skills",
+      "label": "Skills"
+    },
+    {
+      "to": "/contact",
+      "label": "Contact"
+    },
+    {
+      "to": "/CV/",
+      "label": "CV",
+      "external": true
+    }
+  ],
+  "pages": {
+    "home": {
+      "title": "Luca Ostinelli | AI & Computer Engineering",
+      "description": "Luca Ostinelli: M.Sc. student in Computer Engineering (Artificial Intelligence) at Politecnico di Torino, visiting researcher at Saint Louis University and AI division leader at BitPolito.",
+      "keywords": "Luca Ostinelli, computer engineering, artificial intelligence, machine learning, computer vision, Politecnico di Torino, Saint Louis University"
+    },
+    "projects": {
+      "title": "Projects | Luca Ostinelli",
+      "description": "Research, course, hackathon and open-source projects by Luca Ostinelli (semantic correspondence, 6D pose estimation, timetabling optimization, local RAG), with source code.",
+      "keywords": "Luca Ostinelli projects, computer vision, deep learning, optimization, RAG, Rust, GitHub"
+    },
+    "publications": {
+      "title": "Publications | Luca Ostinelli",
+      "description": "Theses and reports by Luca Ostinelli on semantic correspondence, 6D object pose estimation and curve detection in satellite images, with full text and BibTeX.",
+      "keywords": "Luca Ostinelli publications, technical report, bachelor thesis, semantic correspondence, 6D pose estimation, Hough transform"
+    },
+    "experience": {
+      "title": "Experience & Education | Luca Ostinelli",
+      "description": "Experience and education of Luca Ostinelli: Saint Louis University, BitPolito, Politecnico di Torino, University of Pisa, competitions, certifications and volunteering.",
+      "keywords": "Luca Ostinelli experience, education, visiting researcher, UROP, Politecnico di Torino, University of Pisa"
+    },
+    "skills": {
+      "title": "Skills & Technologies | Luca Ostinelli",
+      "description": "Skills of Luca Ostinelli grouped by topic (areas, languages, machine learning, optimization, web and tools), each linked to the projects that use it.",
+      "keywords": "Luca Ostinelli skills, Python, PyTorch, computer vision, optimization, TypeScript, Rust"
+    },
+    "contact": {
+      "title": "Contact | Luca Ostinelli",
+      "description": "Contact Luca Ostinelli about research collaborations, his work or opportunities.",
+      "keywords": "contact Luca Ostinelli, LinkedIn, ORCID, Google Scholar"
+    },
+    "notFound": {
+      "title": "Page not found | Luca Ostinelli",
+      "description": "This page does not exist. Find projects, publications and contact details from the home page or with search.",
+      "keywords": "404, not found"
+    },
+    "cv": {
+      "title": "CV | Luca Ostinelli",
+      "description": "Curriculum vitae of Luca Ostinelli in two versions: a one-page industry CV and an extended academic CV with research, theses and reports.",
+      "keywords": "Luca Ostinelli CV, curriculum vitae, academic CV, resume, Politecnico di Torino"
+    }
+  }
+}

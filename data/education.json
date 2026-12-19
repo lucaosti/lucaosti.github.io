@@ -1,0 +1,52 @@
+{
+  "section": {
+    "title": "Education",
+    "subtitle": "Degrees, theses and languages.",
+    "entriesLabel": "degrees"
+  },
+  "items": [
+    {
+      "id": "msc",
+      "title": "M.Sc. in Computer Engineering, Artificial Intelligence and Data Analytics",
+      "institution": "Politecnico di Torino",
+      "years": "10/2024 - Present",
+      "details": "Master's thesis developed at Saint Louis University (USA), supervised by Prof. Alessio Sacco and Prof. Flavio Esposito.",
+      "links": [
+        {
+          "label": "Master's thesis",
+          "url": "/publications/master-thesis/"
+        }
+      ]
+    },
+    {
+      "id": "bsc",
+      "title": "B.Sc. in Computer Engineering",
+      "institution": "University of Pisa",
+      "years": "09/2019 - 10/2024",
+      "details": "Thesis: Detection of S-shaped curves in satellite images (in Italian), supervised by Prof. Marco Cococcioni.",
+      "links": [
+        {
+          "label": "Bachelor's thesis (PDF, Italian)",
+          "url": "/publications/bachelor-thesis/"
+        }
+      ],
+      "publication": "bachelor-thesis"
+    },
+    {
+      "id": "diploma",
+      "title": "High-school diploma in Computer Science and Telecommunications",
+      "institution": "ITIS G. Galilei, Livorno",
+      "years": "09/2014 - 06/2019"
+    }
+  ],
+  "languages": [
+    {
+      "language": "Italian",
+      "level": "Native"
+    },
+    {
+      "language": "English",
+      "level": "B2 · IELTS 6.5 (2024)"
+    }
+  ]
+}

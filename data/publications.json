@@ -1,0 +1,71 @@
+{
+  "section": {
+    "title": "Publications",
+    "subtitle": "Theses and course reports, with the full text and the code where there is any. Each entry opens to its abstract and a BibTeX citation.",
+    "entriesLabel": "entries"
+  },
+  "items": [
+    {
+      "id": "semantic-correspondence-report",
+      "title": "Semantic Correspondence with Visual Foundation Models: Frozen Features, Light Fine-Tuning and LoRA",
+      "type": "Class project report",
+      "venue": "Advanced Machine Learning, Politecnico di Torino",
+      "institution": "Politecnico di Torino",
+      "date": "06/2026",
+      "published": false,
+      "authors": ["Luca Ostinelli", "Mostafa Kordi", "Zirui Luo", "Guoqiang Zhang"],
+      "description": "Compares approaches to dense semantic correspondence built on vision foundation models (DINOv2, DINOv3 and SAM) on SPair-71k: training-free matching of dense features, spatial refinement with window soft-argmax, and efficient fine-tuning through LoRA and selective unfreezing of transformer blocks. The analysis weighs matching accuracy against the number of trainable parameters and tests the trained models on PF-Willow and PF-Pascal.",
+      "tags": [
+        "Computer Vision",
+        "Image Segmentation",
+        "Deep Learning",
+        "Vision Transformers",
+        "Fine-tuning",
+        "LoRA"
+      ],
+      "pdfUrl": "https://github.com/lucaosti/Semantic-Correspondence/blob/main/report.pdf",
+      "links": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/lucaosti/Semantic-Correspondence"
+        }
+      ],
+      "project": "semantic-correspondence"
+    },
+    {
+      "id": "6d-pose-estimation-report",
+      "title": "Efficient 6D Object Pose Estimation via Geometric Residual Learning",
+      "type": "Class project report",
+      "venue": "Advanced Machine Learning, Politecnico di Torino",
+      "institution": "Politecnico di Torino",
+      "date": "02/2026",
+      "published": false,
+      "authors": ["Luca Ostinelli", "Matin Bayramli", "Alessio Meini", "Luca Visconti"],
+      "description": "Compares approaches to 6D object pose estimation, from RGB-only regression (a ResNet backbone with a pinhole camera model) to RGB-D fusion: MLP-based residual learning, DenseFusion with iterative refinement, keypoint voting (PVN3D) and bidirectional fusion (FFB6D). The analysis covers the trade-offs between accuracy, computational cost and strategy for integrating the two modalities.",
+      "tags": ["Computer Vision", "Deep Learning", "CNNs", "Fine-tuning"],
+      "pdfUrl": "https://github.com/lucaosti/6D-Pose-Estimation/blob/main/report.pdf",
+      "links": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/lucaosti/6D-Pose-Estimation"
+        }
+      ],
+      "project": "6d-pose-estimation"
+    },
+    {
+      "id": "bachelor-thesis",
+      "title": "Detection of S-Shaped Curves in Satellite Images",
+      "type": "Bachelor's thesis",
+      "venue": "B.Sc. in Computer Engineering, University of Pisa · supervised by Prof. Marco Cococcioni",
+      "institution": "University of Pisa",
+      "language": "Italian",
+      "date": "10/2024",
+      "published": false,
+      "authors": ["Luca Ostinelli"],
+      "description": "A Hough-transform method for detecting sigmoid (S-shaped) targets in satellite imagery. Instead of a high-dimensional accumulator, a compact 2D map stores, for each pixel, the best-matching curve parameters and their votes, which reduces memory and makes the peaks (the curve centres) easy to visualize in 3D. A light colour-mask pre-processing step suppresses banding noise; small false positives remain possible where several curves overlap.",
+      "tags": ["Computer Vision", "Image Processing"],
+      "pdfUrl": "/publications/bachelor-thesis/bachelor-thesis.pdf",
+      "links": []
+    }
+  ]
+}

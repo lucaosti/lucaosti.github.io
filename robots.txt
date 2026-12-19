@@ -1,0 +1,9 @@
+# Generated at build time from src/config/site.ts — do not edit by hand.
+User-agent: *
+Allow: /
+
+Sitemap: https://lucaosti.github.io/sitemap.xml
+
+# /data/ is deliberately not disallowed: Googlebot has to fetch the JSON
+# content files while rendering the SPA, or the indexed pages come out
+# empty.

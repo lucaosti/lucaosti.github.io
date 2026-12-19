@@ -1,0 +1,53 @@
+{
+  "hero": {
+    "name": "Luca Ostinelli",
+    "intro": [
+      "I'm a master's student in Computer Engineering, specialising in Artificial Intelligence, at ",
+      {
+        "text": "Politecnico di Torino",
+        "ref": "msc"
+      },
+      ". I'm currently a ",
+      {
+        "text": "visiting researcher at Saint Louis University",
+        "ref": "slu"
+      },
+      ", where my master's thesis is being developed, and I lead the ",
+      {
+        "text": "AI division of BitPolito",
+        "ref": "bitpolito"
+      },
+      ", the university's Bitcoin student association."
+    ],
+    "roles": [
+      {
+        "title": "M.Sc. student in Computer Engineering (AI)",
+        "organization": "Politecnico di Torino",
+        "ref": "msc"
+      },
+      {
+        "title": "Visiting Researcher",
+        "organization": "Saint Louis University",
+        "ref": "slu"
+      },
+      {
+        "title": "AI Division Leader",
+        "organization": "BitPolito",
+        "ref": "bitpolito"
+      }
+    ],
+    "travelCaption": "Every flight I've taken, airport to airport."
+  },
+  "sections": {
+    "background": {
+      "title": "Experience & education",
+      "subtitle": "Positions and degrees. Projects, competitions and certifications are on their own pages.",
+      "entriesLabel": "entries"
+    },
+    "contact": {
+      "title": "Contact",
+      "subtitle": "I read and answer messages on LinkedIn.",
+      "entriesLabel": "channels"
+    }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "section": {
+    "title": "Programmes, competitions & activities",
+    "subtitle": "Competitions, entrepreneurship programmes, talks, certifications and volunteering.",
+    "entriesLabel": "entries"
+  },
+  "items": [
+    {
+      "id": "unicredit-gen-next",
+      "title": "UniCredit Entrepreneurs GEN-NEXT",
+      "category": "Programme",
+      "description": "Intensive start-up programme for about 250 students from seven universities, covering funding, intellectual property, marketing, the circular economy and sustainability. Outputs: an MVP, a pitch deck and a regulatory analysis.",
+      "startDate": "2025-03",
+      "endDate": "2025-03"
+    },
+    {
+      "id": "business-economics",
+      "title": "Business Economics and Organization",
+      "category": "Class project",
+      "description": "Analysis of the business model of Geox S.p.A.: SWOT, cost and revenue structure, financial statements and indicators, and strategic projections, delivered as a full report with recommendations.",
+      "startDate": "2021-03",
+      "endDate": "2021-06"
+    },
+    {
+      "id": "cyber-challenge",
+      "title": "CyberChallenge.IT",
+      "category": "Competition",
+      "description": "National cybersecurity training programme and competition: penetration testing, capture-the-flag challenges, web vulnerabilities and network security. Result: top team, with mentorship and access to selective internships.",
+      "startDate": "2020-02",
+      "endDate": "2020-07"
+    },
+    {
+      "id": "robocup-junior",
+      "title": "RoboCup Junior",
+      "category": "Competition",
+      "description": "Design and programming of autonomous LEGO EV3 robots for the Rescue Line competition (line following and rescue): sensors, path navigation, object grabbing. Regional winner, Tuscany (2019).",
+      "startDate": "2018-01",
+      "endDate": "2019-06"
+    },
+    {
+      "id": "zero-robotics",
+      "title": "Zero Robotics",
+      "category": "Competition",
+      "description": "Programming competition built around the SPHERES micro-satellites of the International Space Station, in simulation: orbit control, docking and cooperative control.",
+      "startDate": "2017-06",
+      "endDate": "2017-07"
+    },
+    {
+      "id": "rome-cup",
+      "title": "Rome Cup",
+      "category": "Competition",
+      "description": "LEGO NXT robot for the Rescue Line competition: autonomous navigation, object collection and reactive behaviour sequences.",
+      "startDate": "2017-01",
+      "endDate": "2017-03"
+    },
+    {
+      "id": "agentic-ai-workshop",
+      "title": "Workshop: Introduction to Agentic AI and LangGraph",
+      "category": "Talk",
+      "description": "Presentation and workshop for the BitPolito community, given with three members of its AI group: agents versus deterministic pipelines, tools, memory and planning, Self-RAG, ReAct and Plan-and-Execute patterns, vector databases as long-term memory, and multi-model orchestration with LangGraph.",
+      "startDate": "2025-12",
+      "endDate": "2025-12"
+    },
+    {
+      "id": "plan-b-hackathon",
+      "title": "Plan B Hackathon",
+      "category": "Competition",
+      "description": "Hackathon of Lugano's Plan ₿ initiative. With a team of four, built Verilocal: a working prototype that promotes Bitcoin payments at local businesses.",
+      "startDate": "2025-07",
+      "endDate": "2025-07",
+      "project": "verilocal"
+    },
+    {
+      "id": "misericordia-livorno",
+      "title": "Ambulance volunteer, Livorno's Hospital (Misericordia)",
+      "category": "Volunteering",
+      "description": "Volunteer on ambulance services.",
+      "startDate": "2018",
+      "endDate": "2022"
+    },
+    {
+      "id": "unicef-livorno",
+      "title": "Volunteer, UNICEF Livorno",
+      "category": "Volunteering",
+      "description": "Volunteer with the Livorno committee of UNICEF.",
+      "startDate": "2017",
+      "endDate": "2018"
+    },
+    {
+      "id": "cisco-ccna",
+      "title": "Cisco CCNA Routing and Switching",
+      "category": "Certification",
+      "description": "Introduction to Networks (2017), Routing and Switching Essentials (2018) and Scaling Networks (2019).",
+      "startDate": "2017",
+      "endDate": "2019-03"
+    },
+    {
+      "id": "starting-finance-club",
+      "title": "Starting Finance Club PoliTo",
+      "category": "Membership",
+      "description": "Seminars, workshops and investment challenges on financial markets, macroeconomics and business strategy, and networking sessions with professionals.",
+      "startDate": "2025-04",
+      "endDate": "2026-03"
+    },
+    {
+      "id": "polimi-machine-learning",
+      "title": "Machine Learning",
+      "category": "Certification",
+      "description": "Course certificate, Politecnico di Milano.",
+      "startDate": "2025-06",
+      "endDate": "2025-06"
+    },
+    {
+      "id": "polimi-learning-with-ai",
+      "title": "Learning with AI",
+      "category": "Certification",
+      "description": "Course certificate, Politecnico di Milano.",
+      "startDate": "2025-06",
+      "endDate": "2025-06"
+    },
+    {
+      "id": "bocconi-ai-fundamentals",
+      "title": "Artificial Intelligence Fundamentals: a Managerial Perspective",
+      "category": "Certification",
+      "description": "Course certificate, Università Bocconi.",
+      "startDate": "2025-05",
+      "endDate": "2025-05"
+    }
+  ]
+}

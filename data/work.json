@@ -1,0 +1,65 @@
+{
+  "section": {
+    "title": "Experience",
+    "subtitle": "Positions, roles and internships.",
+    "entriesLabel": "positions"
+  },
+  "items": [
+    {
+      "id": "slu",
+      "title": "Visiting Researcher",
+      "company": "Saint Louis University",
+      "location": "St. Louis, Missouri, USA",
+      "period": "08/2026 - Present",
+      "description": "Visiting researcher in Prof. Flavio Esposito's lab, for a master's thesis on inter-agent communication for a self-driving rover that inspects maize plants for early pest detection with vision-language-action (VLA) models.",
+      "links": [
+        {
+          "label": "Master's thesis (PDF)",
+          "url": "/publications/master-thesis/"
+        }
+      ]
+    },
+    {
+      "id": "bitpolito",
+      "title": "AI Division Leader",
+      "company": "BitPolito",
+      "location": "Turin, Italy",
+      "period": "05/2026 - Present",
+      "description": "Leading the AI division (about 7 students) of BitPolito, the Bitcoin student association of Politecnico di Torino: assigning tasks, helping members who get stuck and keeping BitPolito Academy, a local-first study assistant, moving as students join and leave; its largest code contributor. Also extracting its retrieval and orchestration layer into a domain-agnostic library for the division's next project."
+    },
+    {
+      "id": "bitpolito-engineer",
+      "title": "AI Software Engineer",
+      "company": "BitPolito",
+      "location": "Turin, Italy",
+      "period": "10/2025 - 05/2026",
+      "description": "Worked on BitPolito Academy, the association's open-source study assistant that runs on local hardware: ingestion of slides, PDFs and textbooks, hybrid retrieval (dense search and BM25) with reranking, and the backend in Python, TypeScript and SQLite.",
+      "project": "bitpolito-academy"
+    },
+    {
+      "id": "urop",
+      "title": "Student Researcher, Undergraduate Research Opportunities Programme (UROP)",
+      "company": "Politecnico di Torino",
+      "location": "Turin, Italy",
+      "period": "05/2025 - 04/2026",
+      "description": "Automatic generation of university course timetables: a relational database of courses and constraints, a linear-programming formulation of hard and soft constraints, iterative refinement with faculty feedback, and a comparison with heuristic and evolutionary approaches. Scaled to 236 courses; the generated timetables were adopted for the courses of the Department of Control and Computer Engineering (DAUIN). Supervised by Prof. Sophie Fosson and Prof. Renato Ferrero.",
+      "project": "urop-timetabling"
+    },
+    {
+      "id": "cosmos-logistics",
+      "title": "Intern",
+      "company": "Cosmos Logistics srl",
+      "location": "Livorno, Italy",
+      "period": "03/2017 - 11/2017",
+      "description": "Technical support and cross-departmental shadowing; localized the company website into English."
+    },
+    {
+      "id": "simurg-ricerche",
+      "title": "Intern",
+      "company": "Simurg Ricerche",
+      "location": "Livorno, Italy",
+      "period": "12/2016 - 10/2017",
+      "description": "Developed and maintained a mobile application for tracking project proposals (\"Open School\"), and supported teachers with afternoon tutoring."
+    }
+  ]
+}

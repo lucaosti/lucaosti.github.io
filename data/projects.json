@@ -1,0 +1,326 @@
+{
+  "section": {
+    "title": "Projects",
+    "subtitle": "Research, coursework, hackathon and open-source software, most of it with public code. Filter by area or technology; every tag also leads to the skills page.",
+    "entriesLabel": "projects"
+  },
+  "items": [
+    {
+      "id": "semantic-correspondence",
+      "title": "Semantic correspondence with vision foundation models",
+      "summary": "Dense keypoint matching between semantically similar images on SPair-71k, comparing DINOv2, DINOv3 and SAM backbones from a training-free baseline to LoRA fine-tuning.",
+      "description": "Four progressive stages: cosine-similarity matching on frozen ViT features, light fine-tuning of the last transformer blocks, window soft-argmax for sub-pixel refinement at inference, and parameter-efficient adaptation with LoRA. Each stage is evaluated with PCK (overall, per category and per difficulty) and the trained models are also tested on PF-Willow and PF-Pascal without retraining. Fine-tuning two blocks of DINOv2 with window soft-argmax reaches 84.9 PCK@0.1, from 53.2 with frozen features; LoRA recovers about 80% of that gain with 0.25 million trainable parameters instead of 14.2 million.",
+      "kind": "Class project",
+      "context": "Advanced Machine Learning · Politecnico di Torino · team of 4",
+      "period": "2026",
+      "featured": true,
+      "tags": [
+        "Computer Vision",
+        "Image Segmentation",
+        "Deep Learning",
+        "Vision Transformers",
+        "Fine-tuning",
+        "LoRA",
+        "Python",
+        "PyTorch",
+        "NumPy",
+        "Matplotlib",
+        "Jupyter",
+        "Google Colab",
+        "LaTeX"
+      ],
+      "links": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/lucaosti/Semantic-Correspondence"
+        },
+        {
+          "label": "Report (PDF)",
+          "url": "https://github.com/lucaosti/Semantic-Correspondence/blob/main/report.pdf"
+        }
+      ],
+      "publication": "semantic-correspondence-report"
+    },
+    {
+      "id": "6d-pose-estimation",
+      "title": "6D object pose estimation from RGB and RGB-D data",
+      "summary": "Five pose-estimation pipelines on LineMOD, from an RGB-only ResNet regressor with a pinhole camera model to RGB-D fusion with DenseFusion, PVN3D and FFB6D.",
+      "description": "The RGB-D models cover MLP-based residual learning, per-pixel fusion with iterative refinement (DenseFusion), keypoint voting (PVN3D) and bidirectional fusion (FFB6D). All five pipelines share one dataset and evaluation interface. The report measures the RGB baseline and the residual model with the ADD/ADD-S metrics and compares them with the published results of DenseFusion, PVN3D and FFB6D. Predicting a correction to a geometric pose estimate reaches 98.8% ADD accuracy.",
+      "kind": "Class project",
+      "context": "Advanced Machine Learning · Politecnico di Torino · team of 4",
+      "period": "2025–2026",
+      "featured": true,
+      "tags": [
+        "Computer Vision",
+        "Object Detection",
+        "Image Segmentation",
+        "Deep Learning",
+        "CNNs",
+        "Fine-tuning",
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "NumPy",
+        "Matplotlib",
+        "Seaborn",
+        "Jupyter"
+      ],
+      "links": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/lucaosti/6D-Pose-Estimation"
+        },
+        {
+          "label": "Report (PDF)",
+          "url": "https://github.com/lucaosti/6D-Pose-Estimation/blob/main/report.pdf"
+        }
+      ],
+      "publication": "6d-pose-estimation-report"
+    },
+    {
+      "id": "urop-timetabling",
+      "title": "Automatic university timetabling",
+      "summary": "Generating university course timetables with a linear-programming model of hard and soft constraints, built as a student researcher in the UROP programme.",
+      "description": "Course and constraint data are extracted from institutional sources into a relational database, and the timetable is formulated as a linear-programming model solved with IBM ILOG CPLEX, balancing hard constraints (curriculum incompatibilities, lecturer availability) against soft preferences (no long teaching blocks, grouped labs). The model was refined iteratively with faculty feedback and compared with heuristic and evolutionary approaches, such as the genetic-algorithm-based FET.",
+      "kind": "Research",
+      "context": "Undergraduate Research Opportunities Programme (UROP) · Politecnico di Torino",
+      "period": "2025–2026",
+      "featured": true,
+      "tags": [
+        "Optimization",
+        "Linear Programming",
+        "Operations Research",
+        "Mathematical Modeling",
+        "IBM ILOG CPLEX",
+        "MATLAB",
+        "SQL",
+        "SQLite"
+      ],
+      "links": [],
+      "experience": "urop"
+    },
+    {
+      "id": "bitpolito-academy",
+      "title": "BitPolito Academy",
+      "summary": "Open-source, local-first AI tutor that turns Bitcoin study material into lessons, quizzes and guided study sessions.",
+      "description": "Slides, PDFs and textbooks are ingested and queried through study actions such as explain, summarize, quiz and open questions. Everything runs locally: retrieval combines dense search (GTE-Large) with BM25, cross-encoder reranking and MMR diversification, and answers are generated by a small open model (Qwen3-4B).",
+      "kind": "Open source",
+      "context": "BitPolito student association · AI division",
+      "period": "2025–present",
+      "featured": true,
+      "tags": [
+        "NLP",
+        "RAG",
+        "LLMs",
+        "Local LLMs",
+        "Hybrid Retrieval",
+        "Reranking",
+        "Python",
+        "TypeScript",
+        "FastAPI",
+        "React",
+        "Next.js",
+        "Tailwind CSS",
+        "Docker",
+        "GitHub Actions",
+        "CI/CD"
+      ],
+      "links": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/BitPolito/bitcoin-academy"
+        }
+      ],
+      "experience": "bitpolito-engineer"
+    },
+    {
+      "id": "staff-scheduler",
+      "title": "Staff Scheduler",
+      "summary": "Workforce-scheduling platform in which a constraint optimizer assigns shifts under coverage, skill, availability and fairness rules.",
+      "description": "Managers build schedules from reusable shift templates; the optimizer honours hard constraints (coverage, skills, availability, weekly hour caps) and soft ones (preferences, workload fairness, rest time between shifts). Two interchangeable engines sit behind one REST endpoint: a greedy TypeScript solver and Google OR-Tools CP-SAT. Node.js/Express and MySQL backend, React frontend, Docker and a CI pipeline on GitHub Actions.",
+      "kind": "Personal project",
+      "context": "Independent project",
+      "period": "2025–present",
+      "featured": false,
+      "tags": [
+        "Optimization",
+        "Constraint Programming",
+        "Google OR-Tools",
+        "TypeScript",
+        "Python",
+        "React",
+        "Node.js",
+        "MySQL",
+        "REST APIs",
+        "Docker",
+        "GitHub Actions",
+        "CI/CD",
+        "Software Testing"
+      ],
+      "links": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/lucaosti/StaffScheduler"
+        }
+      ]
+    },
+    {
+      "id": "ruggine",
+      "title": "Ruggine: group chat in Rust",
+      "summary": "Cross-platform client–server messaging application with group and private chats, written in Rust.",
+      "description": "User registration, group invitations and real-time messaging over WebSocket, plus a REST API and encrypted message storage. The Rust backend (Axum, Tokio, SQLite) was built with attention to CPU usage and binary size, and the client logs its own performance data every two minutes. Runs on Linux, Windows and macOS.",
+      "kind": "Class project",
+      "context": "Systems Programming · Politecnico di Torino · team of 4",
+      "period": "2025",
+      "featured": false,
+      "tags": ["Rust", "JavaScript", "React", "WebSockets", "REST APIs", "SQLite"],
+      "links": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/lucaosti/Rust-project"
+        }
+      ]
+    },
+    {
+      "id": "personal-website",
+      "title": "Personal website",
+      "summary": "This website: a React single-page application with a pre-rendered page for every route and a generated page for every paper and thesis, published on GitHub Pages.",
+      "description": "Content lives in JSON files validated at build time against what the components read, including cross-references between entries and the skills vocabulary; site-wide search, tag filters and structured data are generated from the same files. Built and published by GitHub Actions after tests, linting and a type-checked build.",
+      "kind": "Personal project",
+      "context": "Independent project",
+      "period": "2025–present",
+      "featured": false,
+      "tags": [
+        "TypeScript",
+        "React",
+        "HTML & CSS",
+        "Software Testing",
+        "GitHub Actions",
+        "CI/CD"
+      ],
+      "links": []
+    },
+    {
+      "id": "virtual-podium",
+      "title": "Virtual Podium",
+      "summary": "Virtual-reality application for practising public speaking, with real-time feedback on posture and speech pace.",
+      "description": "Runs on Meta Quest headsets: configurable stages and audiences, body and hand tracking, a teleprompter, spoken coaching feedback and session replay. Designed through a user-centred process: need-finding interviews, task analysis, paper and digital prototypes, heuristic evaluation and usability testing. Built with Unity 6 and the Meta XR SDK, with a native Android app for session management.",
+      "kind": "Class project",
+      "context": "Human-Computer Interaction · Politecnico di Torino · team of 3",
+      "period": "2025–2026",
+      "featured": false,
+      "tags": ["Human-Computer Interaction", "Virtual Reality", "Unity", "C#", "Java"],
+      "links": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/lucaosti/HumanComputerInteraction-project"
+        }
+      ]
+    },
+    {
+      "id": "geocontrol",
+      "title": "GeoControl",
+      "summary": "Layered backend for collecting and visualizing data from networks of geophysical sensors.",
+      "description": "A TypeScript REST API with token-based authentication, documented with Swagger, and covered by unit and integration tests written in Jest. Developed by a team of four following a simulated industrial software-engineering process.",
+      "kind": "Class project",
+      "context": "Software Engineering · Politecnico di Torino · team of 4",
+      "period": "2025",
+      "featured": false,
+      "tags": [
+        "TypeScript",
+        "Node.js",
+        "REST APIs",
+        "SQLite",
+        "Software Testing",
+        "Docker",
+        "GitHub Actions",
+        "CI/CD"
+      ],
+      "links": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/lucaosti/SoftwareEngineering-project"
+        }
+      ]
+    },
+    {
+      "id": "task-manager",
+      "title": "University task-management web app",
+      "summary": "Full-stack single-page application for managing group assignments between students and instructors.",
+      "description": "Role-based access for students and instructors, enforcement of group-formation rules, weighted grading, and secure session-based API authentication with Passport.js. React frontend, Node.js backend, SQLite database.",
+      "kind": "Class project",
+      "context": "Web Applications I · Politecnico di Torino · individual",
+      "period": "2025",
+      "featured": false,
+      "tags": ["JavaScript", "React", "Node.js", "SQLite", "HTML & CSS"],
+      "links": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/lucaosti/WebApplications-project"
+        }
+      ]
+    },
+    {
+      "id": "verilocal",
+      "title": "Verilocal",
+      "summary": "Working prototype, built in two days, that promotes Bitcoin payments at local businesses in Lugano through an interactive map, promotions and recommendations.",
+      "description": "Developed at the Plan B Hackathon in Lugano (July 2025): an interactive map of local businesses, a promotion system for Bitcoin payments, AI-powered recommendations and local cultural events. Users and sellers sign in with decentralized Pubky identities instead of passwords. Next.js/React frontend, Node.js/Express backend, SQLite.",
+      "kind": "Hackathon",
+      "context": "Plan B Hackathon, Lugano · team of 4",
+      "period": "2025",
+      "featured": false,
+      "tags": [
+        "Blockchain",
+        "TypeScript",
+        "React",
+        "Next.js",
+        "Node.js",
+        "SQLite",
+        "Tailwind CSS",
+        "GitHub Actions",
+        "CI/CD"
+      ],
+      "links": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/Verilocal"
+        }
+      ],
+      "activity": "plan-b-hackathon"
+    },
+    {
+      "id": "pacman-simulator",
+      "title": "Pac-Man on a simplified CPU",
+      "summary": "A Pac-Man-style game simulator combining game logic in C with custom assembly programming for a simplified CPU architecture.",
+      "description": "A low-level programming project: the simulator joins high-level logic written in C with assembly routines written for the target architecture.",
+      "kind": "Class project",
+      "context": "Architecture of Computing Systems · Politecnico di Torino",
+      "period": "2025",
+      "featured": false,
+      "tags": ["Embedded Systems", "C", "Assembly"],
+      "links": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/lucaosti/ComputerArchitectures-project"
+        }
+      ]
+    },
+    {
+      "id": "socket-protocol",
+      "title": "Client–server protocol over TCP sockets",
+      "summary": "A client–server application in C built directly on TCP/IP sockets, with its own message protocol.",
+      "description": "Protocol handling and message-exchange logic implemented in C, documented in a report on the architecture, the protocol design and the testing methodology.",
+      "kind": "Class project",
+      "context": "Computer Networks · University of Pisa",
+      "period": "2023",
+      "featured": false,
+      "tags": ["Networking", "C"],
+      "links": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/lucaosti/ComputerNetworks-project"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "section": {
+    "title": "Profiles",
+    "subtitle": "Code, publications and professional profiles.",
+    "entriesLabel": "profiles"
+  },
+  "socials": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/lucaosti"
+    },
+    {
+      "label": "Hugging Face",
+      "url": "https://huggingface.co/lucaosti"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/lucaostinelli/"
+    },
+    {
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=Z0SI_zMAAAAJ"
+    },
+    {
+      "label": "ORCID",
+      "url": "https://orcid.org/0009-0000-4113-6527"
+    },
+    {
+      "label": "ResearchGate",
+      "url": "https://www.researchgate.net/profile/Luca_Ostinelli2"
+    }
+  ]
+}
