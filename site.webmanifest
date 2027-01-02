@@ -1,0 +1,6 @@
+{
+  "name": "Luca Ostinelli",
+  "start_url": "/",
+  "display": "browser",
+  "icons": [{ "src": "/imgs/icon.png", "sizes": "512x512", "type": "image/png" }]
+}
